@@ -1,0 +1,22 @@
+import { createContext, useContext, useState } from "react";
+import MySnackbar from "../componet/snakBar";
+
+const ToastContext = createContext({});
+export const ToustProvider = ({ children }) => {
+    const [open, setOpen] = useState(false);
+    const [message, setMessage] = useState("");
+    function showAlert(message) {
+        setMessage(message);
+        setOpen(true);
+        setTimeout(() => {
+            setOpen(false);
+        }, 2000);
+    }
+    return (
+        <ToastContext.Provider value={{ showAlert }}>
+            <MySnackbar open={open} message={message} />
+            {children}
+        </ToastContext.Provider>
+    );
+};
+export const useToast = () => useContext(ToastContext);

@@ -1,0 +1,173 @@
+/*start my fonts */
+@font-face{
+  font-family: main-font;
+  font-weight: bold;
+  src: url("../public/fonts/ScheherazadeNew-Bold.ttf");
+}
+@font-face{
+  font-family: main-font;
+  font-weight: normal;
+  src: url("../public/fonts/ScheherazadeNew-Medium.ttf");
+}
+@font-face{
+  font-family: main-font;
+  font-weight: bolder;
+  src: url("../public/fonts/ScheherazadeNew-SemiBold.ttf");
+}
+@font-face{
+  font-family: main-font;
+  font-weight: 200;
+  src: url("../public/fonts/ScheherazadeNew-Regular.ttf");
+}
+/*end my fonts */
+
+*{
+  padding: 0;
+  margin: 0;
+  font-family: main-font !important;
+}
+.App{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #222;
+}
+.toListParent{
+  display: flex;
+  flex-direction: column;
+  background-color: white;
+  width: 50%;
+  padding: 10px 15px;
+  border-radius: 4px;
+  height: 60vh;
+  position: relative;
+}
+@media (max-width: 700px) {
+  .toListParent{
+    width: 90%;
+  }
+}
+.toListParent h1{
+  font-size: 45px;
+  border-bottom: 1px solid #999;
+  margin-bottom: 10px;
+  text-align: center;
+}
+.lists{
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  overflow-y: auto;
+}
+.lists .list{
+  background-color: #311b92;
+  padding: 10px;
+  border-radius: 4px;
+  transition: .2s;
+  direction: rtl;
+}
+.lists .list:hover{
+  padding: 20px 10px;
+}
+.btns-group{
+  text-align: center;
+}
+.iconsBtn{
+  transition: .3s !important;
+}
+.iconsBtn:hover{
+  background-color: #c5c5c5 !important;
+  box-shadow: 0px 7px 7px rgba(0, 0, 0, 0.4);
+}
+.yes:hover{
+  background-color: rgba(2, 177, 2, 0.747) !important;
+}
+button.active{
+  background-color: #004d40;
+  color: white;
+}
+.lists .list h2{
+  color: white;
+}
+.lists .list p{
+  color: #ddd;
+  font-size: 20px;
+}
+.addList{
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.MuiFormControl-root{
+  width: 100%;
+}
+.addList button{
+  width: 30%;
+  height: 50px;
+  font-size: 19px;
+}
+#outlined-basic{
+  width: 100%;
+  height: 20px;
+  font-size: 20px;
+  color: black;
+}
+.MuiDialog-container{
+  direction: rtl !important;
+}
+.delet h2{
+  font-weight: bold;
+  font-size: 20px;
+}
+.delet p{
+  font-size: 15px;
+  color: #444;
+  
+}
+.delet button{
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
+button{
+  transition: .3s;
+}
+.yes{
+  background-color: green !important;
+  color: white;
+  border-color: transparent !important;
+}
+.alert{
+  position: absolute;
+  left: 10px;
+  bottom: 10px;
+  width: 170px !important;
+}
+.overlay{
+  height: 100vh;
+  width: 100vw;
+  z-index: 1000;
+  position: fixed;
+  top: 0px;
+  left: 0;
+  background-color: rgba(0, 0, 0, 0.301);
+}
+input{
+  padding: 10px;
+  font-family: sans-serif !important;
+
+}
+.MuiPaper-root{
+  width: 430px;
+}
+.UPD input{
+  background-color: transparent !important;
+  border: none !important;
+}
+.UPD button{
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}
